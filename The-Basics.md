@@ -9,6 +9,8 @@ In the core of Strimble there is a simple sequence:
 
 Each `Action` can have any number of `steps`. While an `action` is like a container, a `step` is what actually performs some operation: play a sound, reply in the chat, trigger a source in OBS, wait for a few seconds, etc. Steps in the action are executed in order, top to bottom. Generally, the next step is only executed when the previous one has finished, but there are exceptions.
 
+> Always save your changes! If you add triggers/actions/steps and just close the program without saving, all your changes will be lost!
+
 # Basic usage
 
 ## Adding a trigger
