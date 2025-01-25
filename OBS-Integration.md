@@ -15,6 +15,8 @@ TBD; there's no OBS triggers as of now.
 
 # Actions and Steps
 
+> All actions: where possible, OBS items are identified by their names (scene name, source name, etc). Strimble retrieves the list of all available scenes and sources from time to time, but it doesn't keep track of the renaming. If you rename anything in OBS, it won't be reflected in Strimble automatically. You must find the actions/steps that refer to these modified items and change their names accordingly.
+
 The following OBS-related action steps are implemented (you can find them in the `OBS` submenu when creating a new step):
 
 ## Set OBS source visibility
